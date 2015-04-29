@@ -12,6 +12,7 @@ also checkout some plugins:
 - i'll add more later
 
 ##resources
+ - [How to Switch to Vim](http://naildrivin5.com/blog/2013/04/24/how-to-switch-to-vim.html#fnref:1)
  - [Learn Vim Progressively](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)
  - ["Speak" Vim](http://yanpritzker.com/2011/12/16/learn-to-speak-vim-verbs-nouns-and-modifiers/)
  - [YouTube vid: Learning Vim in a Week](https://www.youtube.com/watch?v=_NUO4JEtkDw)
@@ -19,3 +20,8 @@ also checkout some plugins:
  - [Someone else's resources list](http://www.labnol.org/internet/learning-vim-for-beginners/28820/)
  - [Why use Vim](http://www.viemu.com/a-why-vi-vim.html)
  - [Level Up With VimCasts.org](http://vimcasts.org/episodes/archive/)
+ - [Somone's vim plugins list](http://mirnazim.org/writings/vim-plugins-i-use/)
+ - [Vim on VPS](https://www.digitalocean.com/community/tutorials/how-to-use-vundle-to-manage-vim-plugins-on-a-linux-vps)
+ - [.vim directory structure](http://www.panozzaj.com/blog/2011/09/09/vim-directory-structure/)
+ - [Ubuntu docs vim howto](https://help.ubuntu.com/community/VimHowto)
+ - [vim cheat sheet](http://vimsheet.com/)
