@@ -26,3 +26,4 @@ also checkout some plugins:
  - [Ubuntu docs vim howto](https://help.ubuntu.com/community/VimHowto)
  - [vim cheat sheet](http://vimsheet.com/)
  - [vim documentation](http://vimdoc.sourceforge.net/)
+ - [vim spells](http://stackoverflow.com/questions/726894/what-are-the-dark-corners-of-vim-your-mom-never-told-you-about)
