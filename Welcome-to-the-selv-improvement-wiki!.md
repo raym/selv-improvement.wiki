@@ -1,4 +1,4 @@
-#Welcome to the selv-improvement wiki!
+#vim
 
 ##absolute beginners
 
@@ -25,3 +25,4 @@ also checkout some plugins:
  - [.vim directory structure](http://www.panozzaj.com/blog/2011/09/09/vim-directory-structure/)
  - [Ubuntu docs vim howto](https://help.ubuntu.com/community/VimHowto)
  - [vim cheat sheet](http://vimsheet.com/)
+ - [vim documentation](http://vimdoc.sourceforge.net/)
