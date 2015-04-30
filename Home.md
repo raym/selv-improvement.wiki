@@ -1,4 +1,4 @@
-#vim
+#Welcome to the selv improvement wiki!
 
 ##absolute beginners
 
