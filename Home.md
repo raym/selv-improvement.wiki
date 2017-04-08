@@ -44,5 +44,5 @@ also checkout some plugins:
 ### split screen
 1. use `:vsp` to split a buffer vertically
 1. use `:sp` to split a buffer horizontally
-1. use `Ctrl`+`j`,`k`,`h`,`l` to switch buffers in one of the four directions
+1. use `Ctrl`+`w` then hit `j`,`k`,`h`,`l` to switch to a buffer in one of the four directions
 1. use `Ctrl`+`=` to equalize the size of the buffers
