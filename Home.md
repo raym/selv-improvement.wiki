@@ -27,6 +27,7 @@ To get into configuration, try [vim's .vimrc example](https://github.com/vim/vim
 also checkout some plugins:
 - [NerdTree](http://www.vim.org/scripts/script.php?script_id=1658)
   - i don't use this but i know people who do and say it's awesome.
+  - although some say don't bother: https://shapeshed.com/vim-netrw/
 - i'll add more later
 
 ## what i do (right now)
